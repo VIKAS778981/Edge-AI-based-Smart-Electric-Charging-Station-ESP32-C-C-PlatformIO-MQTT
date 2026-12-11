@@ -1,0 +1,2 @@
+# Edge-AI-based-Smart-Electric-Charging-Station-ESP32-C-C-PlatformIO-MQTT
+Edge AI-based smart EV charging station on ESP32 (C/C++, PlatformIO, Wokwi). Modular firmware with ADC current/voltage sensing, DHT22, relay control and 16 A overload alarm. Publishes telemetry to ThingsBoard via MQTT, supports RPC (setRelayState, setThrottle), and runs on-device ML to predict arrival and duration for duty-cycle throttling.
